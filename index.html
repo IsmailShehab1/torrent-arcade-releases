@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://images.igdb.com; connect-src https://yghejttolggsgvuyaebt.supabase.co; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Torrent Arcade</title>
+  <meta name="description" content="Browse PC games, keep your wishlist and follow game events. Syncs with Torrent Arcade on your PC.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Arcade">
+  <meta name="ta-version" content="1.0.15">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top" id="top">
+    <button class="icon-btn back" id="back" type="button" aria-label="Back" hidden></button>
+    <a class="brand" id="brand" href="#/" aria-label="Torrent Arcade home">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="2" y="2" width="28" height="28" rx="7" class="logo-tile"/>
+        <path d="M8.5 13.5a3.5 3.5 0 0 1 3.5-3.5h8a3.5 3.5 0 0 1 3.5 3.5V18a4 4 0 0 1-6.6 3l-.4-.4h-3l-.4.4A4 4 0 0 1 8.5 18z" class="logo-pad"/>
+        <path d="M12.3 13.3v3.4M10.6 15h3.4" class="logo-cross"/>
+        <circle cx="19.8" cy="14" r="1.05" class="logo-dot"/><circle cx="19.8" cy="17" r="1.05" class="logo-btn"/>
+      </svg>
+      <span class="wordmark">torrent <span>arcade</span></span>
+    </a>
+    <span class="top-title" id="topTitle" hidden></span>
+    <span class="top-gap"></span>
+    <a class="icon-btn" id="searchBtn" href="#/search" aria-label="Search"></a>
+    <a class="icon-btn avatar" id="accountBtn" href="#/account" aria-label="Account"></a>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Sections">
+    <a href="#/" data-tab="home"><i data-icon="home"></i><span>Home</span></a>
+    <a href="#/explore" data-tab="explore"><i data-icon="compass"></i><span>Explore</span></a>
+    <a href="#/events" data-tab="events"><i data-icon="calendar"></i><span>Events</span></a>
+    <a href="#/library" data-tab="library"><i data-icon="heart"></i><span>Library</span><b class="count" id="libCount" hidden></b></a>
+  </nav>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <noscript><p class="noscript">Torrent Arcade needs JavaScript to show games.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
